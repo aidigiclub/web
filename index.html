@@ -655,6 +655,14 @@
       border-radius: 17px;
       background: rgba(18,30,62,.55);
       border: 1px solid rgba(120,170,255,.1);
+      transition: .25s;
+      cursor: pointer;
+    }
+
+    .product-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(80,220,255,.25);
+      box-shadow: 0 12px 30px rgba(0,0,0,.2);
     }
 
     .product-icon {
@@ -698,7 +706,8 @@
       transition: .25s;
     }
 
-    .download:hover {
+    .download:hover,
+    .product-card:hover .download {
       background: #4d9cff;
       color: #061022;
     }
@@ -1435,6 +1444,7 @@
       </div>
 
       <div class="slider-dots" id="memberDots"></div>
+    </section>
 
     <section class="section reveal" id="products">
       <div class="section-heading">
@@ -1446,31 +1456,83 @@
       </div>
 
       <div class="product-grid">
-        <div class="product-card">
+        <a href="https://github.com/user-attachments/files/31349265/Mua.Noel.D.u.Tien.mp3" class="product-card">
           <div class="product-icon">
             <i class="fa-solid fa-music"></i>
           </div>
           <div class="product-info">
             <h3>Mùa Noel Đầu Tiên</h3>
-            <p>Văn Ngọc Đăng Khoa & Bùi Hồng Quân</p>
+            <p>Văn Ngọc Đăng Khoa &amp; Bùi Hồng Quân</p>
           </div>
-          <a href="https://github.com/user-attachments/files/31349265/Mua.Noel.D.u.Tien.mp3" class="download">
+          <span class="download">
             <i class="fa-solid fa-download"></i>
-          </a>
-        </div>
+          </span>
+        </a>
 
-        <div class="product-card">
+        <a href="https://aidigiclub.github.io/sp-aidigiclub/fillap/" target="_blank" rel="noopener noreferrer" class="product-card">
           <div class="product-icon">
             <i class="fa-solid fa-gamepad"></i>
           </div>
           <div class="product-info">
             <h3>FILLAP GAME</h3>
-            <p>Phan Đức Mạnh & Đào Văn Tùng Lâm</p>
+            <p>Phan Đức Mạnh &amp; Đào Văn Tùng Lâm</p>
           </div>
-          <a href="https://aidigiclub.github.io/sp-aidigiclub/fillap/" target="_blank" class="download">
+          <span class="download">
             <i class="fa-solid fa-right-to-bracket"></i>
-          </a>
-        </div>
+          </span>
+        </a>
+
+        <a href="https://chemkit-ken.vercel.app/" target="_blank" rel="noopener noreferrer" class="product-card">
+          <div class="product-icon">
+            <i class="fa-solid fa-flask"></i>
+          </div>
+          <div class="product-info">
+            <h3>ChemKit</h3>
+            <p>Trần Hoàng Luân &amp; Lê Phan Ni Na</p>
+          </div>
+          <span class="download">
+            <i class="fa-solid fa-right-to-bracket"></i>
+          </span>
+        </a>
+
+        <a href="https://brain-break-b-t-l-t-v-th-c-s-ng-nhi-u-h-n.ai.studio/" target="_blank" rel="noopener noreferrer" class="product-card">
+          <div class="product-icon">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="product-info">
+            <h3>BrainBreak</h3>
+            <p>Bùi Nguyễn Tường Vy &amp; Ngô Uyên Nhi</p>
+          </div>
+          <span class="download">
+            <i class="fa-solid fa-right-to-bracket"></i>
+          </span>
+        </a>
+
+        <a href="./storybook.html" target="_blank" rel="noopener noreferrer" class="product-card">
+          <div class="product-icon">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <div class="product-info">
+            <h3>Storybook</h3>
+            <p>Lê Võ Thiên Nga &amp; Hồ Trần Bảo Khánh</p>
+          </div>
+          <span class="download">
+            <i class="fa-solid fa-right-to-bracket"></i>
+          </span>
+        </a>
+
+        <a href="https://h-nh-tr-nh-tr-ng-nguy-n-vui-ca-dao-t-c-ng.ai.studio/" target="_blank" rel="noopener noreferrer" class="product-card">
+          <div class="product-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="product-info">
+            <h3>Hành Trình Trạng Nguyên</h3>
+            <p>Trần Phan Đức Huy &amp; Lê Đại Nhật</p>
+          </div>
+          <span class="download">
+            <i class="fa-solid fa-right-to-bracket"></i>
+          </span>
+        </a>
 
       </div>
     </section>
